@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greg Crocker | Practical AI for Small Business</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #243247;
+  background: #f4f6f9;
+  line-height: 1.7;
+}
+header {
+  background: #10243d;
+  color: white;
+  padding: 80px 24px;
+  text-align: center;
+}
+header h1 {
+  font-size: clamp(40px, 7vw, 64px);
+  margin: 0;
+}
+.gold { color: #e5bd72; }
+header p { font-size: 19px; }
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 24px;
+}
+section { margin-bottom: 48px; }
+h2 { color: #10243d; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border-top: 4px solid #c49a50;
+  box-shadow: 0 3px 12px #00000009;
+}
+.card h3 { margin-top: 0; }
+.director {
+  background: #10243d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+footer {
+  background: #10243d;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Greg Crocker</h1>
+  <p class="gold">
+    Entrepreneur | AI Business Strategist |
+    National Sales Trainer
+  </p>
+  <h2 style="color:white">
+    Practical AI for Small Business
+  </h2>
+  <p>More profit. Less friction. Greater freedom.</p>
+</header>
+
+<main>
+
+<section>
+  <h2>About Greg</h2>
+  <p>
+    Greg Crocker is an experienced entrepreneur,
+    national sales trainer, former jewelry designer
+    and business owner who has helped build and
+    develop multiple businesses throughout his career.
+  </p>
+  <p>
+    As the owner of RoofMD, Greg brings approximately
+    15 years of roofing industry experience and
+    actively integrates artificial intelligence
+    into everyday business operations.
+  </p>
+  <p>
+    Today, Greg is expanding his focus toward helping
+    roofing contractors, service companies and other
+    small-business owners understand and implement
+    practical AI solutions.
+  </p>
+</section>
+
+<section>
+  <h2>Artificial Intelligence in Action</h2>
+  <p>Real-world business applications and areas of expertise.</p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Sales & Training</h3>
+      Sales presentations, objection handling,
+      telephone scripts and employee education.
+    </div>
+
+    <div class="card">
+      <h3>Estimating & Proposals</h3>
+      Material calculations, labor costs,
+      profit margins and professional proposals.
+    </div>
+
+    <div class="card">
+      <h3>Insurance Documentation</h3>
+      Estimate analysis, documentation
+      and supplement preparation.
+    </div>
+
+    <div class="card">
+      <h3>Financial Management</h3>
+      Budgeting, expense analysis,
+      job profitability and cash-flow planning.
+    </div>
+
+    <div class="card">
+      <h3>Marketing & Advertising</h3>
+      Campaign development, lead generation,
+      local search and promotional content.
+    </div>
+
+    <div class="card">
+      <h3>Creative Production</h3>
+      AI imagery, video concepts,
+      digital avatars and voice technology.
+    </div>
+
+    <div class="card">
+      <h3>Market Intelligence</h3>
+      Competitive research, pricing analysis
+      and business opportunity evaluation.
+    </div>
+
+    <div class="card">
+      <h3>Business Systems</h3>
+      AI-assisted workflows, operating procedures
+      and business automation planning.
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Storm Masters AI Headquarters</h2>
+  <p>
+    An AI-assisted business management and training
+    architecture currently under development.
+  </p>
+
+  <div class="director">
+    <strong>Greg Crocker</strong><br>
+    Founder & Chairman
+  </div>
+
+  <div class="director">
+    AI Executive Director
+  </div>
+
+  <div class="grid">
+    <div class="card">Masters Academy</div>
+    <div class="card">Sales Command Center</div>
+    <div class="card">Roofing Estimator</div>
+    <div class="card">Business Books</div>
+    <div class="card">Creative Studio</div>
+    <div class="card">Sir Build-a-Lot AI Assistant</div>
+  </div>
+</section>
+
+<section>
+  <h2>AI Means Business</h2>
+  <p>
+    A proposed interactive workshop designed to
+    help small-business owners overcome the
+    intimidation associated with artificial
+    intelligence through live demonstrations,
+    hands-on training and practical business examples.
+  </p>
+  <p>
+    The objective is not simply to teach people
+    what AI can do, but how to put it to work
+    in their own businesses.
+  </p>
+</section>
+
+<section>
+  <h2>Real Business. Real Experience.</h2>
+  <p>
+    Learn more about Greg's roofing business at
+    <a href="https://roofmd.com">RoofMD.com</a>.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <h2 style="color:white">Greg Crocker</h2>
+  <p>Practical AI for Small Business</p>
+  <p class="gold">
+    More profit. Less friction. Greater freedom.
+  </p>
+</footer>
+
+</body>
+</html>
